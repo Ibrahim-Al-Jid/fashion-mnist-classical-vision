@@ -1,0 +1,241 @@
+{
+  "dataset": {
+    "name": "Fashion-MNIST",
+    "train": 60000,
+    "test": 10000,
+    "fit_split": 50000,
+    "validation_split": 10000
+  },
+  "finalists_trained_on": 50000,
+  "selection_validation": {
+    "hist_gb_pixels": {
+      "accuracy": 0.9035,
+      "macro_f1": 0.9032553073856505,
+      "fit_seconds": 328.7
+    },
+    "mlp_pixels": {
+      "accuracy": 0.8997,
+      "macro_f1": 0.8995440690338489,
+      "fit_seconds": 55.1
+    },
+    "hog_svc_rbf": {
+      "accuracy": 0.8949,
+      "macro_f1": 0.8947131863293489,
+      "fit_seconds": 92.2
+    },
+    "svc_rbf_pca": {
+      "accuracy": 0.8947,
+      "macro_f1": 0.8943455638083604,
+      "fit_seconds": 40.0
+    },
+    "hog_logreg": {
+      "accuracy": 0.8886,
+      "macro_f1": 0.8885494775746237,
+      "fit_seconds": 87.7
+    },
+    "random_forest": {
+      "accuracy": 0.8824,
+      "macro_f1": 0.8810302179405685,
+      "fit_seconds": 100.1
+    },
+    "logreg_pixels": {
+      "accuracy": 0.8553,
+      "macro_f1": 0.8544765170612225,
+      "fit_seconds": 44.5
+    },
+    "dummy": {
+      "accuracy": 0.1,
+      "macro_f1": 0.01818181818181818,
+      "fit_seconds": 0.0
+    }
+  },
+  "selected_model": "hist_gb_pixels",
+  "runner_up": "mlp_pixels",
+  "test": {
+    "hist_gb_pixels": {
+      "accuracy": 0.8936,
+      "macro_f1": 0.8933768233686209,
+      "fit_seconds": 270.1
+    },
+    "mlp_pixels": {
+      "accuracy": 0.8887,
+      "macro_f1": 0.8887072630519575,
+      "fit_seconds": 39.8
+    },
+    "logreg_pixels": {
+      "accuracy": 0.8437,
+      "macro_f1": 0.8428030107808645,
+      "fit_seconds": 37.7
+    },
+    "dummy": {
+      "accuracy": 0.1,
+      "macro_f1": 0.01818181818181818,
+      "fit_seconds": 0.0
+    }
+  },
+  "selected_test_accuracy_ci95": [
+    0.8873975,
+    0.8996025
+  ],
+  "mcnemar_selected_vs_runner_up": {
+    "a_only_correct": 427,
+    "b_only_correct": 378,
+    "p_value": 0.09062614527224226
+  },
+  "mcnemar_selected_vs_logreg": {
+    "a_only_correct": 730,
+    "b_only_correct": 231,
+    "p_value": 6.782427609667107e-61
+  },
+  "per_class_selected": [
+    {
+      "class": "T-shirt/top",
+      "precision": 0.844574780058651,
+      "recall": 0.864,
+      "f1": 0.8541769649036085,
+      "support": 1000
+    },
+    {
+      "class": "Trouser",
+      "precision": 0.9958847736625515,
+      "recall": 0.968,
+      "f1": 0.9817444219066938,
+      "support": 1000
+    },
+    {
+      "class": "Pullover",
+      "precision": 0.8003857280617165,
+      "recall": 0.83,
+      "f1": 0.8149239077074129,
+      "support": 1000
+    },
+    {
+      "class": "Dress",
+      "precision": 0.8917322834645669,
+      "recall": 0.906,
+      "f1": 0.8988095238095238,
+      "support": 1000
+    },
+    {
+      "class": "Coat",
+      "precision": 0.821605550049554,
+      "recall": 0.829,
+      "f1": 0.8252862120457939,
+      "support": 1000
+    },
+    {
+      "class": "Sandal",
+      "precision": 0.983789260385005,
+      "recall": 0.971,
+      "f1": 0.9773527931555108,
+      "support": 1000
+    },
+    {
+      "class": "Shirt",
+      "precision": 0.7154989384288747,
+      "recall": 0.674,
+      "f1": 0.694129763130793,
+      "support": 1000
+    },
+    {
+      "class": "Sneaker",
+      "precision": 0.9467455621301775,
+      "recall": 0.96,
+      "f1": 0.9533267130089375,
+      "support": 1000
+    },
+    {
+      "class": "Bag",
+      "precision": 0.9769539078156313,
+      "recall": 0.975,
+      "f1": 0.975975975975976,
+      "support": 1000
+    },
+    {
+      "class": "Ankle boot",
+      "precision": 0.9570858283433133,
+      "recall": 0.959,
+      "f1": 0.958041958041958,
+      "support": 1000
+    }
+  ],
+  "top_confusions_selected": [
+    {
+      "true": "Shirt",
+      "predicted": "T-shirt/top",
+      "count": 127
+    },
+    {
+      "true": "Shirt",
+      "predicted": "Pullover",
+      "count": 94
+    },
+    {
+      "true": "T-shirt/top",
+      "predicted": "Shirt",
+      "count": 87
+    },
+    {
+      "true": "Coat",
+      "predicted": "Pullover",
+      "count": 85
+    },
+    {
+      "true": "Pullover",
+      "predicted": "Coat",
+      "count": 81
+    }
+  ],
+  "learning_curve": [
+    {
+      "n_train": 2500,
+      "val_accuracy": 0.841
+    },
+    {
+      "n_train": 5000,
+      "val_accuracy": 0.8578
+    },
+    {
+      "n_train": 10000,
+      "val_accuracy": 0.8783
+    },
+    {
+      "n_train": 20000,
+      "val_accuracy": 0.8925
+    },
+    {
+      "n_train": 40000,
+      "val_accuracy": 0.9008
+    },
+    {
+      "n_train": 50000,
+      "val_accuracy": 0.9035
+    }
+  ],
+  "robustness_test_accuracy": {
+    "hist_gb_pixels": {
+      "clean": 0.8936,
+      "shift 1px": 0.8376,
+      "shift 2px": 0.6817,
+      "shift 3px": 0.4401,
+      "noise 0.1": 0.6982,
+      "noise 0.2": 0.545
+    },
+    "mlp_pixels": {
+      "clean": 0.8887,
+      "shift 1px": 0.8102,
+      "shift 2px": 0.5279,
+      "shift 3px": 0.3056,
+      "noise 0.1": 0.8473,
+      "noise 0.2": 0.6906
+    },
+    "logreg_pixels": {
+      "clean": 0.8437,
+      "shift 1px": 0.7442,
+      "shift 2px": 0.5017,
+      "shift 3px": 0.2946,
+      "noise 0.1": 0.8154,
+      "noise 0.2": 0.7282
+    }
+  }
+}

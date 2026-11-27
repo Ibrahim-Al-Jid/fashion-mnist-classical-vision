@@ -1,0 +1,42 @@
+{
+  "dummy": {
+    "accuracy": 0.1,
+    "macro_f1": 0.01818181818181818,
+    "fit_seconds": 0.0
+  },
+  "logreg_pixels": {
+    "accuracy": 0.8553,
+    "macro_f1": 0.8544765170612225,
+    "fit_seconds": 44.5
+  },
+  "random_forest": {
+    "accuracy": 0.8824,
+    "macro_f1": 0.8810302179405685,
+    "fit_seconds": 100.1
+  },
+  "hist_gb_pixels": {
+    "accuracy": 0.9035,
+    "macro_f1": 0.9032553073856505,
+    "fit_seconds": 328.7
+  },
+  "mlp_pixels": {
+    "accuracy": 0.8997,
+    "macro_f1": 0.8995440690338489,
+    "fit_seconds": 55.1
+  },
+  "svc_rbf_pca": {
+    "accuracy": 0.8947,
+    "macro_f1": 0.8943455638083604,
+    "fit_seconds": 40.0
+  },
+  "hog_logreg": {
+    "accuracy": 0.8886,
+    "macro_f1": 0.8885494775746237,
+    "fit_seconds": 87.7
+  },
+  "hog_svc_rbf": {
+    "accuracy": 0.8949,
+    "macro_f1": 0.8947131863293489,
+    "fit_seconds": 92.2
+  }
+}

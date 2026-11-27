@@ -1,0 +1,11 @@
+# Core
+numpy==2.2.6
+scipy>=1.13
+scikit-learn==1.7.2
+scikit-image>=0.25
+
+# Plots
+matplotlib==3.10.9
+
+# Tests
+pytest>=8
